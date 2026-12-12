@@ -1,5 +1,7 @@
 # precedent
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-juw12-precedent-cee7cfe5/badge.svg)](https://www.tensorblock.co/mcp/servers/github-juw12-precedent-cee7cfe5)
+
 [![M8ven Score](https://m8ven.ai/badge/mcp/juw12/precedent)](https://m8ven.ai/mcp/juw12/precedent?s=readme) [![Glama score](https://glama.ai/mcp/servers/juw12/precedent/badges/score.svg)](https://glama.ai/mcp/servers/juw12/precedent) [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/juw12/precedent)
 
 **Stop false "I can't"s and unchecked "done"s in your AI coding agents.**
